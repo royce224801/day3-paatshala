@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arrow Function Example</title>
+</head>
+<body>
+    <h2>Greeting with Arrow Function</h2>
+
+    <label>Enter name:</label>
+    <input type="text" id="nameInput" placeholder="e.g. Alice">
+    <button onclick="showGreeting()">Greet</button>
+
+    <p id="message"></p>
+
+    <script>
+        const greet = (name) => `Hello, ${name}`;
+
+        function showGreeting() {
+            const name = document.getElementById("nameInput").value;
+            document.getElementById("message").textContent = greet(name);
+        }
+    </script>
+</body>
+</html>

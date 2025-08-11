@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Largest Number in Array</title>
+</head>
+<body>
+    <h1>Find Largest Number</h1>
+
+    <script>
+        function findLargest(numbers) {
+            let largest = numbers[0]; // start with first element
+            for (let num of numbers) {
+                if (num > largest) {
+                    largest = num;
+                }
+            }
+            return largest;
+        }
+
+        let arr = [12, 45, 7, 89, 23];
+        document.write("Array: " + arr + "<br>");
+        document.write("Largest Number: " + findLargest(arr));
+    </script>
+</body>
+</html>

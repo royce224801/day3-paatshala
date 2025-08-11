@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Template Literal Example</title>
+</head>
+<body>
+    <h2>Greeting with Template Literals</h2>
+
+    <label>Enter name:</label>
+    <input type="text" id="nameInput" placeholder="e.g. Alice">
+    <button onclick="showMessage()">Show Message</button>
+
+    <p id="message"></p>
+
+    <script>
+        function showMessage() {
+            const name = document.getElementById("nameInput").value;
+            const msg = `Hello ${name}, welcome!`; // template literal
+            document.getElementById("message").textContent = msg;
+        }
+    </script>
+</body>
+</html>
